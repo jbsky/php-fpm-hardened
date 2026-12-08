@@ -103,8 +103,8 @@ l usr/lib/libsharpyuv.so.0 -> libsharpyuv.so.0.<version>
 f 0755 0:0 elf usr/lib/libsharpyuv.so.0.<version>
 l usr/lib/libsodium.so.26 -> libsodium.so.26.<version>
 f 0755 0:0 elf usr/lib/libsodium.so.26.<version>
-l usr/lib/libsqlite3.so.0 -> libsqlite3.so.3.53.4
-f 0755 0:0 elf usr/lib/libsqlite3.so.3.53.4
+l usr/lib/libsqlite3.so.0 -> libsqlite3.so.3.54.1
+f 0755 0:0 elf usr/lib/libsqlite3.so.3.54.1
 f 0755 0:0 elf usr/lib/libssl.so.3
 l usr/lib/libstdc++.so.6 -> libstdc++.so.6.<version>
 f 0755 0:0 elf usr/lib/libstdc++.so.6.<version>
