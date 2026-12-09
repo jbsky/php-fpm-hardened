@@ -17,7 +17,7 @@
 # ---------------------------------------------------------------------------
 # Stage 0: builder — compile PHP extensions from source
 # ---------------------------------------------------------------------------
-FROM php:8.5.13-fpm-alpine@sha256:8d5129b877e1ef1a1a415c0c757c84bb062fd418c0a36c130b97eec6cf2a2d63 AS builder
+FROM php:8.5.13-fpm-alpine@sha256:cb7b14ce4f380d9c3785a6a5c88fb1624026bdf6c907c5620605809cc541adc5 AS builder
 
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
